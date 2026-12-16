@@ -6,7 +6,7 @@ I am a final-year BS Computer Science student at the University of Baltistan, Sk
 
 ## Featured project
 
-**[Deep Learning Pipeline for Kidney Stone Detection, Segmentation and Size Estimation](https://github.com/Nianok-amitaf/kidney-stone-detection-segmentation)** (final year research project)
+**[Deep Learning Pipeline for Kidney Stone Detection, Segmentation and Size Estimation](https://github.com/Nianok-amitaf/kidney-stone-detection)** (final year research project)
 
 CT image, then **YOLOv11m** (finds the stone), then **SAM** (outlines it), then longest-diameter measurement, shown on a **React + Flask** web app. Adapted to local CT images from a hospital in Skardu. Detection results are reported on the project page, together with the limitations.
 
